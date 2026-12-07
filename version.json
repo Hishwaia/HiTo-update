@@ -1,0 +1,22 @@
+{
+  "_note": "Update manifest for the HiTo plugin. Edit this template, never the generated version.json. Version and date are filled by the build (target SyncVersionToPackaging in HiTo.csproj); installer name and SHA-256 by Tools\\Make-Release.ps1. Publish Output\\version.json — it is the only copy carrying a real checksum. Placeholder names are not spelled out here on purpose: substitution would replace them inside this note too.",
+  "version": "3.0.5",
+  "released": "2026-12-07",
+  "pageUrl": "https://github.com/Hishwaia/HiTo-update",
+  "requires": "Civil 3D 2027 и новее",
+  "minSeries": "R26.0",
+  "autoInstall": true,
+  "installer": "HiTo Setup v3.0.5.exe",
+  "sha256": "92f4c68d9bf6e92be5798f3db85c12ceb6bb8113c3dae9ef39856bd8f3ec4ff7",
+  "normsUrl": "https://raw.githubusercontent.com/Hishwaia/HiTo-norms/main/",
+  "notes": [
+    "В настройках сетки осей можно задать коэффициент высоты текста в марках. Размер текста сразу виден в образце, а значение сохраняется между сеансами.",
+    "Исправлено перестроение одиночных осей. Вспомогательные копии линий без марок исключаются из перестроения, сохраняются длина осей и направление стрелок.",
+    "Общие улучшения и исправление ошибок."
+  ],
+  "notesEn": [
+    "Axis grid settings now include a marker text height factor. The preview updates as you type, and the value is saved between sessions.",
+    "Fixed restyling for single axes. It skips unmarked copies used as construction lines and preserves axis lengths and arrow directions.",
+    "General improvements and bug fixes."
+  ]
+}
